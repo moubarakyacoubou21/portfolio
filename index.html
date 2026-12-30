@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;600;700&display=swap">
 <style>
-:root{--y:#3A0F1A;--k:#15100F;--c:#F7F1E6;--g:#D9B87F}*{box-sizing:border-box;min-width:0}
+:root{--y:#3A0F1A;--k:#15100F;--c:#F4EDE1;--g:#D9B87F}*{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:20px}
 body{margin:0;color-scheme:light;background:var(--c);color:var(--k);font:17px/1.5 "DM Sans",sans-serif;overflow-x:clip}
 h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}
@@ -13,7 +13,7 @@ a:focus-visible,video:focus-visible{outline:3px solid #CBA76B;outline-offset:3px
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
 <style>
-header{background:var(--y);color:var(--c);display:grid;grid-template-columns:1.2fr 1fr;align-items:stretch}
+header{background:linear-gradient(135deg,#4A1420,#1E070D);color:var(--c);display:grid;grid-template-columns:1.2fr 1fr;align-items:stretch}
 header div{padding:clamp(24px,5vw,64px);display:flex;flex-direction:column;justify-content:center;gap:20px}
 header h1{font-size:clamp(44px,8vw,104px);text-transform:none}
 header img{width:100%;height:100%;max-height:640px;object-fit:cover;object-position:50% 15%;display:block}
@@ -29,11 +29,12 @@ section:nth-of-type(odd){background:var(--k);color:var(--c)}.in{display:grid;gap
 .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),330px));gap:28px 20px;align-items:end}
 video{width:100%;display:block;background:#000;border-radius:6px}.w{grid-column:span 1}
 .l{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}.l .v{max-width:330px}
-footer{background:var(--y);color:var(--c);padding:clamp(40px,6vw,76px) clamp(16px,4vw,48px)}footer>*{max-width:1240px;margin-inline:auto}footer p{margin-top:12px;max-width:none}
+footer{background:linear-gradient(135deg,#4A1420,#1E070D);border-top:2px solid #CBA76B;color:var(--c);padding:clamp(40px,6vw,76px) clamp(16px,4vw,48px)}footer>*{max-width:1240px;margin-inline:auto}#animation{background:#3A0F1A;color:var(--c)}.s{color:#8A6631;font-weight:700}section:nth-of-type(odd) .s,#animation .s{color:var(--g)}video{outline:1px solid #CBA76B55}h3{padding-top:8px;border-top:1px solid #CBA76B}footer p{margin-top:12px;max-width:none}
 </style>
 <main id="m"></main>
 <footer id="contact"><h2>Travaillons ensemble.</h2><p>E-mail : <a href="mailto:moubarakyacoubou21@gmail.com">moubarakyacoubou21@gmail.com</a></p><p>WhatsApp : <a href="https://wa.me/2290156273414">+229 01 56 27 34 14</a></p><p>Instagram : <a href="https://www.instagram.com/mabhumoriste">@mabhumoriste</a></p></footer>
 <script>{
+const K={ficesb:"Vidéo, tournage et montage",habitat:"Community management, montage",eureka:"Vidéo, humour de marque",pep229:"Vidéo, motion design",byblos:"Vidéo, événement",animation:"Vidéo, motion design"};
 const S=[
 ["ficesb","FICESB, la boutique en scènes","Tournage et montage pour une boutique de Godomey.",[["ficesb-scene","La cliente et la poudre de soufre"],["ficesb-mixeur","Le mixeur plongeant"],["ficesb-produit","La poudre de soufre, présentée de près"]]],
 ["habitat","Habitat-Afrik, l’immobilier en vidéo","Montage pour une plateforme d’annonces présente dans quatre pays.",[["habitat-alerte","Alerte Secteur",1],["habitat-plateforme","La plateforme",1],["habitat-biens","Les biens, au format vertical"]]],
@@ -41,7 +42,7 @@ const S=[
 ["pep229","PEP229, le catalogue des fêtes","Une minute de motion design pour les visiteurs de fin d’année.",[["pep229-fetes","Vous venez à Cotonou pour les fêtes ?"]]],
 ["byblos","PEP229, une nuit au Byblos","La soirée Jāngäl x Byblos, à Cotonou.",[["byblos-entree","L’entrée, la DJ, le public"],["byblos-salle","La salle et la scène"]]],
 ["animation","Eurêka, le motion design","Animations créées avec l’aide de l’IA.",[["eureka-combien","« C’est combien ? »"],["eureka-clients","Vos anciens clients valent de l’or"],["eureka-google","Invisible sur Google"],["eureka-marketing","Pôle 07, marketing digital"],["eureka-assistanat","Pôle 10, assistanat virtuel"]]]];
-document.getElementById('m').innerHTML=S.map(([i,t,d,v])=>`<section id="${i}"><div class="in"><h2>${t}</h2><p>${d}</p></div><div class="g ${v.some(x=>x[2])?'l':''}">${v.map(([f,n,w])=>`<div id="${f}" class="${w?'':'v'}"><video controls playsinline preload="none" poster="p/${f}.jpg" aria-label="${n}"><source src="v/${f}.mp4" type="video/mp4"></video><h3>${n}</h3></div>`).join('')}</div></section>`).join('');
+document.getElementById('m').innerHTML=S.map(([i,t,d,v])=>`<section id="${i}"><div class="in"><p class="s">${K[i]}</p><h2>${t}</h2><p>${d}</p></div><div class="g ${v.some(x=>x[2])?'l':''}">${v.map(([f,n,w])=>`<div id="${f}" class="${w?'':'v'}"><video controls playsinline preload="none" poster="p/${f}.jpg" aria-label="${n}"><source src="v/${f}.mp4" type="video/mp4"></video><h3>${n}</h3></div>`).join('')}</div></section>`).join('');
 document.addEventListener('play',e=>document.querySelectorAll('video').forEach(v=>v!==e.target&&v.pause()),true);
 const go=()=>{const e=location.hash.length>1&&document.getElementById(location.hash.slice(1));e&&e.scrollIntoView({block:'start'})};
 addEventListener('hashchange',go);addEventListener('load',go);go();
